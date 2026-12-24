@@ -1,12 +1,11 @@
 {
-  "versionCode": 69,
-  "versionName": "3.15.1",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.1.apk",
+  "versionCode": 71,
+  "versionName": "3.15.3",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.3.apk",
   "size": 83299179,
   "notes": [
-    "Wallpaper video kini tampil di layar TV pada HP",
-    "Layar YouTube dan aplikasi lain bisa dilihat di HP setelah izin di TV",
-    "Gambar layar di HP lebih tajam",
-    "Tentang: Created by NaufalDrumeo"
+    "Remote HP: tombol di beranda jalan di Android TV baru (Chromecast)",
+    "Remote HP: perbaikan panah dan OK di YouTube dan aplikasi lain",
+    "Remote HP: tahan OK dan gambar layar diperbaiki"
   ]
 }
