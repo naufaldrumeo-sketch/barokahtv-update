@@ -1,12 +1,12 @@
 {
-  "versionCode": 68,
-  "versionName": "3.15.0",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.0.apk",
-  "size": 83295083,
+  "versionCode": 69,
+  "versionName": "3.15.1",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.1.apk",
+  "size": 83299179,
   "notes": [
-    "Remote dari HP bisa dari luar rumah, dengan aplikasi BarokahTV Remote",
-    "Layar TV bisa tampil di HP",
-    "Panah dan OK dari HP bisa jalan di YouTube dan aplikasi lain (hubungkan sekali)",
-    "Semua fitur baru bawaannya mati: nyalakan di Setelan, Remote dari HP"
+    "Wallpaper video kini tampil di layar TV pada HP",
+    "Layar YouTube dan aplikasi lain bisa dilihat di HP setelah izin di TV",
+    "Gambar layar di HP lebih tajam",
+    "Tentang: Created by NaufalDrumeo"
   ]
 }
