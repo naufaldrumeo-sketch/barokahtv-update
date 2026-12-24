@@ -1,11 +1,10 @@
 {
-  "versionCode": 72,
-  "versionName": "3.15.4",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.4.apk",
+  "versionCode": 73,
+  "versionName": "3.15.5",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.5.apk",
   "size": 83303275,
   "notes": [
-    "Remote HP: kartu Sedang diputar dengan judul, channel dan tombol jeda",
-    "Remote HP: perbaikan panah dan OK di YouTube dan aplikasi lain",
-    "Perlu aplikasi BarokahTV Remote 1.0.2 di HP"
+    "Matikan TV: perbaikan izin di Chromecast dan Android TV lain",
+    "Matikan TV: juga bisa lewat Tombol penuh dari aplikasi HP"
   ]
 }
