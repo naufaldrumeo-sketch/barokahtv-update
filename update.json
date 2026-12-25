@@ -1,10 +1,12 @@
 {
-  "versionCode": 73,
-  "versionName": "3.15.5",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.15.5.apk",
-  "size": 83303275,
+  "versionCode": 75,
+  "versionName": "3.16.1",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.1.apk",
+  "size": 83311467,
   "notes": [
-    "Matikan TV: perbaikan izin di Chromecast dan Android TV lain",
-    "Matikan TV: juga bisa lewat Tombol penuh dari aplikasi HP"
+    "Remote dari HP hidup sejak TV menyala, dengan tombol lengkap",
+    "Touchpad, kursor, ketik dari HP, dan dukungan mouse",
+    "Gambar layar di HP lebih cepat dan bisa mulus di satu Wi-Fi",
+    "Layar wirid: tulisan Arab bersebelahan dengan judul"
   ]
 }
