@@ -1,12 +1,11 @@
 {
-  "versionCode": 75,
-  "versionName": "3.16.1",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.1.apk",
-  "size": 83311467,
+  "versionCode": 76,
+  "versionName": "3.16.2",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.2.apk",
+  "size": 83332213,
   "notes": [
-    "Remote dari HP hidup sejak TV menyala, dengan tombol lengkap",
-    "Touchpad, kursor, ketik dari HP, dan dukungan mouse",
-    "Gambar layar di HP lebih cepat dan bisa mulus di satu Wi-Fi",
-    "Layar wirid: tulisan Arab bersebelahan dengan judul"
+    "Waktu Magrib–Isya terisi penuh: Yasin, Al-Waqi'ah, Al-Mulk, lalu Ratib Al-Haddad",
+    "Kecepatan bacaan menyesuaikan waktu Isya",
+    "Ajakan sholat dan judul azan lebih tebal dan jelas"
   ]
 }
