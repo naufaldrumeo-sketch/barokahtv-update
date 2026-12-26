@@ -1,11 +1,11 @@
 {
-  "versionCode": 78,
-  "versionName": "3.16.4",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.4.apk",
+  "versionCode": 79,
+  "versionName": "3.16.5",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.5.apk",
   "size": 83955010,
   "notes": [
-    "Layar wirid: latar senja, zamrud, dan langit malam dengan ornamen",
-    "Tombol penuh: perbaikan sambungan, hubungkan ulang sekali dari HP",
-    "Ikon aplikasi tampil di aplikasi HP (Remote 1.1.3)"
+    "Setelan TV tidak lagi tertutup sendiri",
+    "Android 13 ke atas: panah dan OK dari HP jalan tanpa kode lewat izin Aksesibilitas",
+    "Pesan Tombol penuh lebih jelas"
   ]
 }
