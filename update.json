@@ -1,11 +1,11 @@
 {
-  "versionCode": 76,
-  "versionName": "3.16.2",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.2.apk",
-  "size": 83332213,
+  "versionCode": 78,
+  "versionName": "3.16.4",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.4.apk",
+  "size": 83955010,
   "notes": [
-    "Waktu Magrib–Isya terisi penuh: Yasin, Al-Waqi'ah, Al-Mulk, lalu Ratib Al-Haddad",
-    "Kecepatan bacaan menyesuaikan waktu Isya",
-    "Ajakan sholat dan judul azan lebih tebal dan jelas"
+    "Layar wirid: latar senja, zamrud, dan langit malam dengan ornamen",
+    "Tombol penuh: perbaikan sambungan, hubungkan ulang sekali dari HP",
+    "Ikon aplikasi tampil di aplikasi HP (Remote 1.1.3)"
   ]
 }
