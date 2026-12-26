@@ -1,11 +1,11 @@
 {
-  "versionCode": 79,
-  "versionName": "3.16.5",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.5.apk",
-  "size": 83955010,
+  "versionCode": 80,
+  "versionName": "3.16.6",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.6.apk",
+  "size": 83959106,
   "notes": [
-    "Setelan TV tidak lagi tertutup sendiri",
-    "Android 13 ke atas: panah dan OK dari HP jalan tanpa kode lewat izin Aksesibilitas",
-    "Pesan Tombol penuh lebih jelas"
+    "Pengingat azan yang sudah lewat tidak muncul lagi saat TV baru dinyalakan",
+    "Popup pengingat selalu hilang setelah 15 detik",
+    "Azan, wirid, dan jadwal TV mati yang terlambat tidak dijalankan"
   ]
 }
