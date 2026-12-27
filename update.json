@@ -1,11 +1,11 @@
 {
-  "versionCode": 80,
-  "versionName": "3.16.6",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.6.apk",
+  "versionCode": 81,
+  "versionName": "3.16.7",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.7.apk",
   "size": 83959106,
   "notes": [
-    "Pengingat azan yang sudah lewat tidak muncul lagi saat TV baru dinyalakan",
-    "Popup pengingat selalu hilang setelah 15 detik",
-    "Azan, wirid, dan jadwal TV mati yang terlambat tidak dijalankan"
+    "Matikan TV: status izin sekarang sesuai keadaan sebenarnya",
+    "Kalau gagal karena izin, halaman izinnya langsung terbuka",
+    "Layar wirid: tulisan Arab tidak lagi menyentuh lentera"
   ]
 }
