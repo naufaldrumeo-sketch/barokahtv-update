@@ -1,11 +1,10 @@
 {
-  "versionCode": 84,
-  "versionName": "3.17.0",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.17.0.apk",
-  "size": 83963202,
+  "versionCode": 85,
+  "versionName": "3.17.1",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.17.1.apk",
+  "size": 83967298,
   "notes": [
-    "RAK berganti jadi Folder: tampil sebagai kotak di Semua aplikasi",
-    "Tahan OK pada folder untuk ubah isi, ganti nama, kunci PIN, atau hapus",
-    "RAK yang sudah ada otomatis jadi folder"
+    "Setelan volume azan, screen saver, wallpaper, dan backsound kini diberi keterangan",
+    "Saat memilih angka, hasilnya langsung terlihat sesuai volume TV"
   ]
 }
