@@ -1,11 +1,11 @@
 {
-  "versionCode": 83,
-  "versionName": "3.16.9",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.16.9.apk",
-  "size": 83959106,
+  "versionCode": 84,
+  "versionName": "3.17.0",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-3.17.0.apk",
+  "size": 83963202,
   "notes": [
-    "Wirid: istighfar dan sholawat 100x diutamakan setelah Ratib Al-Haddad",
-    "Setelan TV dan izin mematikan layar dibuka langsung ke halaman aslinya",
-    "Kalau halaman tidak terbuka, jalan lain dicoba otomatis"
+    "RAK berganti jadi Folder: tampil sebagai kotak di Semua aplikasi",
+    "Tahan OK pada folder untuk ubah isi, ganti nama, kunci PIN, atau hapus",
+    "RAK yang sudah ada otomatis jadi folder"
   ]
 }
