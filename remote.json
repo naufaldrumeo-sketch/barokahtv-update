@@ -1,11 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.4.0",
-  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-Remote-1.4.0.apk",
+  "versionCode": 14,
+  "versionName": "1.4.1",
+  "url": "https://raw.githubusercontent.com/naufaldrumeo-sketch/barokahtv-update/main/BarokahTV-Remote-1.4.1.apk",
   "size": 136267,
-  "sha256": "ed58de8ebe6bcd0abf50a40f00e0f6acf9de4e1cdfc97e8fe4bed165914cf62f",
+  "sha256": "dae5495ccb4914bceff2cae9ba4c7c187b7113c34e609f8dc3a1fe2c381e48a8",
   "notes": [
-    "Pasang BarokahTV Launcher ke TV langsung dari HP, atau bagikan link unduhannya",
-    "Aplikasi remote bisa diperbarui dari dalam aplikasi"
+    "Kartu BarokahTV Launcher dipindah ke paling bawah"
   ]
 }
